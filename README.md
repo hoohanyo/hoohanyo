@@ -1,66 +1,57 @@
-**🇬🇧 English** · [🇭🇺 Magyar](#-magyar) · [🇩🇪 Deutsch](#-deutsch)
+### 🇬🇧 English
 
-## Hi there! 👋
+Hi! I build web apps as a hobby, with the help of Claude (Anthropic's AI).
 
-I'm not an audio professional: I started building this app for myself, to finally understand what I'm doing in my own car. The calculations are based on well-known formulas and manufacturer data, but the final word always belongs to your ears and an experienced installer. It runs in the browser on phones and computers alike — no download, no sign-up.
+**🔊 OhmTone – free car audio planner for beginners**
+I'm not a car audio professional. I started OhmTone for myself, to finally understand what I'm doing in my own car: what goes where, how thick the cables should be, and how to set the EQ so it really sounds good. Maybe it helps you too.
 
-### 🔊 Tunify – car audio designer
-**👉 [hoohanyo.github.io/Tunify](https://hoohanyo.github.io/Tunify/)**
+- Plan a full system step by step: speakers, amplifier, subwoofer, cables, fuses
+- Wiring diagram drawn from your own project, tap any wire to see what it does
+- EQ assistant with phone-microphone measurement and before/after comparison
+- Time alignment, box and crossover calculators, sound tests, settings sheet
+- Runs in the browser on phone, tablet or computer – nothing to download, no sign-up
+- English, German and Hungarian
 
-📖 [User guide (PDF)](https://hoohanyo.github.io/Tunify/docs/Tunify_guide_EN.pdf) · 🎬 [30-second intro video](https://hoohanyo.github.io/Tunify/docs/Tunify_promo_EN.mp4)
+👉 **[hoohanyo.github.io/OhmTone](https://hoohanyo.github.io/OhmTone/)** · 📘 [User guide (PDF)](https://hoohanyo.github.io/OhmTone/docs/OhmTone_guide_EN.pdf)
 
-Helps you plan and tune a car audio system, even if you know nothing about it.
-
-- **System planner:** answer a few questions and get a starting setup, then go step by step through speakers, amplifier and subwoofer, with a budget.
-- **Tuning:** shows how to set your EQ based on the sound you like. With the phone's microphone it can even measure your car's own quirks.
-- **Wiring diagrams:** colourful, tappable diagrams with an explanation for every wire.
-- **Calculators:** subwoofer box, crossover, cable size, impedance, time alignment.
-- **Sound test:** test signals to check speakers and polarity.
-- **Cars & experiences:** factory speaker sizes and other people's installation tips.
-- **Settings sheet:** every setting on one page, printable.
-
-Available in English, German and Hungarian. If you like, add it to your home screen as an app — it works offline too.
-
----
-
-### 🇭🇺 Magyar
-
-Nem vagyok audiós szakember: ezt az appot magamnak kezdtem írni, hogy végre értsem, mit csinálok az autómban. A számítások ismert képletekre és gyári adatokra épülnek, de a végső szót mindig a füled és egy hozzáértő beszerelő mondja ki. Böngészőben fut, telefonon és gépen is, letöltés és regisztráció nélkül.
-
-**🔊 Tunify – autóhifi-tervező: [hoohanyo.github.io/Tunify](https://hoohanyo.github.io/Tunify/)**
-
-📖 [Használati útmutató (PDF)](https://hoohanyo.github.io/Tunify/docs/Tunify_utmutato_HU.pdf) · 🎬 [Bemutató videó (angol)](https://hoohanyo.github.io/Tunify/docs/Tunify_promo_EN.mp4)
-
-Segít megtervezni és beállítani az autóhifit akkor is, ha nem értesz hozzá.
-
-- **Rendszertervező:** pár kérdés után javasol egy kiinduló rendszert, és végigvezet a hangszórókon, az erősítőn és a mélyládán, a költségkerettel együtt.
-- **Hangolás:** megmutatja, hogyan állítsd be az EQ-t aszerint, milyen hangzást szeretsz. A telefon mikrofonjával az autó saját hibáit is ki tudja mérni.
-- **Bekötési rajzok:** színes, kattintható rajzok, amelyeken minden vezeték mellett ott a magyarázat.
-- **Kalkulátorok:** mélyláda, hangváltó, kábel-keresztmetszet, impedancia, időkorrekció.
-- **Hangteszt:** tesztjelek a hangszórók és a polaritás ellenőrzéséhez.
-- **Autók és tapasztalatok:** gyári hangszóróméretek és mások beszerelési tippjei.
-- **Beállítási lap:** minden beállítás egy oldalon, nyomtatható.
-
-Magyarul, németül és angolul. Ha szeretnéd, appként a kezdőképernyőre is kiteheted, és net nélkül is működik.
+*OhmTone is a free hobby project made with Claude. The calculations use well-known formulas and manufacturer data, but always check them yourself or with an installer – I can't take responsibility for any damage.*
 
 ---
 
 ### 🇩🇪 Deutsch
 
-Ich bin kein Audio-Profi: Diese App habe ich ursprünglich für mich selbst geschrieben, um endlich zu verstehen, was ich in meinem Auto eigentlich mache. Die Berechnungen beruhen auf bekannten Formeln und Herstellerangaben, aber das letzte Wort haben immer deine Ohren und ein erfahrener Einbauer. Läuft im Browser auf Handy und Computer – ohne Download und ohne Anmeldung.
+Hallo! Ich baue hobbymäßig Web-Apps, mit Hilfe von Claude (der KI von Anthropic).
 
-**🔊 Tunify – Car-HiFi-Planer: [hoohanyo.github.io/Tunify](https://hoohanyo.github.io/Tunify/)**
+**🔊 OhmTone – kostenloser Car-HiFi-Planer für Einsteiger**
+Ich bin kein Car-HiFi-Profi. OhmTone habe ich ursprünglich für mich selbst gebaut, um endlich zu verstehen, was ich in meinem Auto mache: was wohin kommt, wie dick die Kabel sein müssen und wie man den EQ so einstellt, dass es wirklich gut klingt. Vielleicht hilft es dir auch.
 
-📖 [Benutzerhandbuch (PDF)](https://hoohanyo.github.io/Tunify/docs/Tunify_Handbuch_DE.pdf) · 🎬 [Kurzes Vorstellungsvideo (Englisch)](https://hoohanyo.github.io/Tunify/docs/Tunify_promo_EN.mp4)
+- Komplette Anlage Schritt für Schritt planen: Lautsprecher, Verstärker, Subwoofer, Kabel, Sicherungen
+- Anschlussplan aus deinem eigenen Projekt – tippe auf ein Kabel, um zu sehen, wofür es ist
+- EQ-Assistent mit Messung über das Handymikrofon und Vorher-Nachher-Vergleich
+- Laufzeitkorrektur, Gehäuse- und Frequenzweichenrechner, Tontests, Einstellungsblatt
+- Läuft im Browser auf Handy, Tablet oder Computer – kein Download, keine Anmeldung
+- Deutsch, Englisch und Ungarisch
 
-Hilft dir, deine Car-HiFi-Anlage zu planen und einzustellen – auch ohne Vorkenntnisse.
+👉 **[hoohanyo.github.io/OhmTone](https://hoohanyo.github.io/OhmTone/)** · 📘 [Benutzerhandbuch (PDF)](https://hoohanyo.github.io/OhmTone/docs/OhmTone_Handbuch_DE.pdf)
 
-- **Anlagenplaner:** Nach ein paar Fragen schlägt er eine Grundausstattung vor und führt dich Schritt für Schritt durch Lautsprecher, Verstärker und Subwoofer – mit Budget.
-- **Klangabstimmung:** Zeigt dir, wie du den EQ nach deinem Geschmack einstellst. Mit dem Handymikrofon misst er sogar die Eigenheiten deines Autos.
-- **Schaltpläne:** Farbige, antippbare Pläne mit einer Erklärung zu jedem Kabel.
-- **Rechner:** Subwoofer-Gehäuse, Frequenzweiche, Kabelquerschnitt, Impedanz, Laufzeitkorrektur.
-- **Klangtest:** Testsignale zur Prüfung von Lautsprechern und Polarität.
-- **Autos und Erfahrungen:** Werksmaße der Lautsprecher und Einbautipps von anderen.
-- **Einstellblatt:** Alle Einstellungen auf einer Seite, druckbar.
+*OhmTone ist ein kostenloses Hobbyprojekt, entstanden mit Claude. Die Berechnungen beruhen auf bekannten Formeln und Herstellerangaben, prüfe sie aber immer selbst oder mit einem Einbauer – für Schäden kann ich keine Haftung übernehmen.*
 
-Auf Deutsch, Englisch und Ungarisch. Wenn du willst, kannst du sie als App auf den Startbildschirm legen – sie funktioniert auch offline.
+---
+
+### 🇭🇺 Magyar
+
+Szia! Hobbiból készítek webappokat, Claude (az Anthropic mesterséges intelligenciája) segítségével.
+
+**🔊 OhmTone – ingyenes autóhifi-tervező kezdőknek**
+Nem vagyok autóhifis szakember. Az OhmTone-t magamnak kezdtem írni, hogy végre értsem, mit csinálok az autómban: mit hova kell kötni, mekkora kábel kell, és hogyan kell beállítani az EQ-t, hogy tényleg jól szóljon. Hátha neked is segít.
+
+- Teljes rendszer megtervezése lépésről lépésre: hangszórók, erősítő, mélyláda, kábelek, biztosítékok
+- Bekötési rajz a saját projektedből – bármelyik vezetékre koppintva látod, mire való
+- EQ-segéd telefonmikrofonos méréssel és előtte–utána összehasonlítással
+- Időkorrekció, láda- és keresztváltó-kalkulátor, hangtesztek, beállítólap
+- Böngészőben fut telefonon, tableten és gépen – nem kell letölteni, nem kell regisztrálni
+- Magyarul, németül és angolul
+
+👉 **[hoohanyo.github.io/OhmTone](https://hoohanyo.github.io/OhmTone/)** · 📘 [Használati útmutató (PDF)](https://hoohanyo.github.io/OhmTone/docs/OhmTone_utmutato_HU.pdf)
+
+*Az OhmTone ingyenes, hobbiból készült app, Claude segítségével. A számítások ismert képletekre és gyári adatokra épülnek, de mindig ellenőrizd őket te magad vagy egy beszerelő – az esetleges károkért nem vállalok felelősséget.*
