@@ -7,6 +7,8 @@ I'm not an audio professional: I started building this app for myself, to finall
 ### 🔊 Tunify – car audio designer
 **👉 [hoohanyo.github.io/Tunify](https://hoohanyo.github.io/Tunify/)**
 
+📖 [User guide (PDF)](https://hoohanyo.github.io/Tunify/docs/Tunify_guide_EN.pdf) · 🎬 [30-second intro video](https://hoohanyo.github.io/Tunify/docs/Tunify_promo_EN.mp4)
+
 Helps you plan and tune a car audio system, even if you know nothing about it.
 
 - **System planner:** answer a few questions and get a starting setup, then go step by step through speakers, amplifier and subwoofer, with a budget.
@@ -27,6 +29,8 @@ Nem vagyok audiós szakember: ezt az appot magamnak kezdtem írni, hogy végre �
 
 **🔊 Tunify – autóhifi-tervező: [hoohanyo.github.io/Tunify](https://hoohanyo.github.io/Tunify/)**
 
+📖 [Használati útmutató (PDF)](https://hoohanyo.github.io/Tunify/docs/Tunify_utmutato_HU.pdf) · 🎬 [Bemutató videó (angol)](https://hoohanyo.github.io/Tunify/docs/Tunify_promo_EN.mp4)
+
 Segít megtervezni és beállítani az autóhifit akkor is, ha nem értesz hozzá.
 
 - **Rendszertervező:** pár kérdés után javasol egy kiinduló rendszert, és végigvezet a hangszórókon, az erősítőn és a mélyládán, a költségkerettel együtt.
@@ -46,6 +50,8 @@ Magyarul, németül és angolul. Ha szeretnéd, appként a kezdőképernyőre is
 Ich bin kein Audio-Profi: Diese App habe ich ursprünglich für mich selbst geschrieben, um endlich zu verstehen, was ich in meinem Auto eigentlich mache. Die Berechnungen beruhen auf bekannten Formeln und Herstellerangaben, aber das letzte Wort haben immer deine Ohren und ein erfahrener Einbauer. Läuft im Browser auf Handy und Computer – ohne Download und ohne Anmeldung.
 
 **🔊 Tunify – Car-HiFi-Planer: [hoohanyo.github.io/Tunify](https://hoohanyo.github.io/Tunify/)**
+
+📖 [Benutzerhandbuch (PDF)](https://hoohanyo.github.io/Tunify/docs/Tunify_Handbuch_DE.pdf) · 🎬 [Kurzes Vorstellungsvideo (Englisch)](https://hoohanyo.github.io/Tunify/docs/Tunify_promo_EN.mp4)
 
 Hilft dir, deine Car-HiFi-Anlage zu planen und einzustellen – auch ohne Vorkenntnisse.
 
